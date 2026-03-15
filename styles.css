@@ -1,0 +1,100 @@
+.container {
+    padding: auto;
+    margin-left: 200px;
+    margin-top: 100px;
+    margin-right: 200px;
+    
+}
+
+.Section1 {
+    display: flex;
+   gap: 550px;
+}
+
+.Sub-section1 {
+    color: rgb(32, 1, 61);
+}
+
+.h1 {
+    font-weight: bold;
+}
+.rating-section {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px 
+}
+
+.rating{
+background:#f0e9f3;
+padding:15px 20px;
+border-radius:8px;
+font-weight:600;
+color:#512051;
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.rating1{
+transform:translateX(0);
+gap: 30px;
+}
+
+.rating2{
+transform:translateX(30px);
+gap: 30px;
+}
+
+.rating3{
+transform:translateX(60px);
+gap: 30px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(3,3fr);
+gap:30px;
+}
+
+.card{
+background:#512051;
+color:white;
+padding:30px;
+border-radius:10px;
+}
+
+.user{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:20px;
+}
+
+.user img{
+width:40px;
+height:40px;
+border-radius:50%;
+}
+
+.buyer{
+color:#ee68a4;
+font-size:14px;
+}
+
+.review{
+line-height:1.6;
+font-size:14px;
+}
+
+.text {
+    line-height: 1px;
+}
+
+.card:nth-child(2){
+transform:translateY(20px);
+}
+
+.card:nth-child(3){
+transform:translateY(40px);
+}
